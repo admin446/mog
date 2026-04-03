@@ -1,0 +1,1 @@
+tree -a -I "vendor|node_modules|framework|media|.git" -L 5 > structure.md

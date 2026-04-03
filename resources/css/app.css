@@ -1,0 +1,15 @@
+/* 引入 Tabler 核心樣式 */
+@import '@tabler/core/dist/css/tabler.min.css';
+@import '@tabler/core/dist/css/tabler-vendors.min.css';
+@import "@tabler/icons-webfont/dist/tabler-icons.min.css";
+
+/* * 針對 iOS 的優化：確保表單字體大於 16px，防止 Safari 自動縮放
+ * 以及處理底部安全距離 (Safe Area)
+ */
+input, select, textarea {
+    font-size: 16px !important;
+}
+
+body {
+    padding-bottom: env(safe-area-inset-bottom);
+}
